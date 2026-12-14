@@ -101,6 +101,8 @@ export interface ShopConfig {
     colorScheme: ColorScheme;
     /** Shopify menu the footer columns come from (`SHOPIFY_FOOTER_MENU_HANDLE`, default `footer`). */
     menuHandle: string;
+    /** corbel_footer metaobject entry with the footer copy (`SHOPIFY_FOOTER_SETTINGS_HANDLE`, default `footer`). */
+    settingsHandle: string;
   };
   header: {
     /** Section scheme of the header bar; its dropdown, mega and market panels keep it when a hero turns the bar transparent. */

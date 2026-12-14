@@ -62,6 +62,7 @@ export const shopConfig = {
   footer: {
     colorScheme: "scheme-4",
     menuHandle: process.env.SHOPIFY_FOOTER_MENU_HANDLE || "footer",
+    settingsHandle: process.env.SHOPIFY_FOOTER_SETTINGS_HANDLE || "footer",
   },
   header: {
     colorScheme: "scheme-1",

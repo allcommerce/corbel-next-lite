@@ -41,7 +41,7 @@ describe("NotFoundContent", () => {
     expect(NOT_FOUND_DESTINATIONS).toEqual([
       { href: "/collections/all", label: "Shop all" },
       { href: "/pages/about", label: "About" },
-      { href: "/pages/contact", label: "Contact" },
+      { href: "/search", label: "Search" },
       { href: "/blogs/journal", label: "Journal" },
     ]);
     for (const { href } of NOT_FOUND_DESTINATIONS)

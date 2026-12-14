@@ -21,8 +21,6 @@ import { CookiePreferencesButton } from "./cookie-preferences";
 import { PaymentIcons } from "./payment-icons";
 import { SocialLinks } from "./social-links";
 
-export const FOOTER_HANDLE = "footer";
-
 const COLUMN_HEADING = "text-xs font-medium tracking-[0.1em] text-muted-strong uppercase";
 const DESKTOP_HEADING = cn(COLUMN_HEADING, "leading-[1.2]");
 const BOTTOM_TEXT = "text-xs leading-(--body-line-height) text-muted-strong";
@@ -36,7 +34,7 @@ export async function Footer() {
   const [menu, paymentMethods, settings, year] = await Promise.all([
     getMenu({ handle: shopConfig.footer.menuHandle, locale }).catch(() => null),
     getPaymentMethods({ locale }).catch(() => []),
-    getFooterSettings({ handle: FOOTER_HANDLE }),
+    getFooterSettings({ handle: shopConfig.footer.settingsHandle }),
     getCopyrightYear(),
   ]);
   const columns: MenuItem[] = (menu ?? []).slice(0, settings?.visit ? 3 : 4);

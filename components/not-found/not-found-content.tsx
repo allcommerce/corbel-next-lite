@@ -14,7 +14,7 @@ const INTRO =
 export const NOT_FOUND_DESTINATIONS = [
   { href: "/collections/all", label: "Shop all" },
   { href: "/pages/about", label: "About" },
-  { href: "/pages/contact", label: "Contact" },
+  { href: "/search", label: "Search" },
   { href: "/blogs/journal", label: "Journal" },
 ] as const;
 
