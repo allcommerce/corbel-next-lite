@@ -34,7 +34,7 @@ const POWERED_BY_SHOPIFY_URL =
 export async function Footer() {
   const locale = await getRouteCommerceLocale();
   const [menu, paymentMethods, settings, year] = await Promise.all([
-    getMenu({ handle: "footer", locale }).catch(() => null),
+    getMenu({ handle: shopConfig.footer.menuHandle, locale }).catch(() => null),
     getPaymentMethods({ locale }).catch(() => []),
     getFooterSettings({ handle: FOOTER_HANDLE }),
     getCopyrightYear(),

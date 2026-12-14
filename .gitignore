@@ -47,3 +47,5 @@ certificates
 .turbo
 
 tmp/
+
+.vercel

@@ -27,7 +27,7 @@ export async function Nav() {
   const [brand, menu, megaMenus] = await Promise.all([
     // Fall back outside the cached read so a Shopify outage is never cached as "no logo".
     getShopBrand().catch((): ShopBrand => ({ logo: null })),
-    getMenu({ handle: "main-menu", locale }).catch(() => null),
+    getMenu({ handle: shopConfig.header.menuHandle, locale }).catch(() => null),
     getMegaMenus({ locale }).catch((): MegaMenu[] => []),
   ]);
   const items: MenuItem[] = menu ?? [

@@ -99,10 +99,14 @@ export interface ShopConfig {
   footer: {
     /** Section scheme from app/corbel-theme.css; the mobile tab-bar spacer below the footer uses it too. */
     colorScheme: ColorScheme;
+    /** Shopify menu the footer columns come from (`SHOPIFY_FOOTER_MENU_HANDLE`, default `footer`). */
+    menuHandle: string;
   };
   header: {
     /** Section scheme of the header bar; its dropdown, mega and market panels keep it when a hero turns the bar transparent. */
     colorScheme: ColorScheme;
+    /** Shopify menu the header navigation comes from (`SHOPIFY_MAIN_MENU_HANDLE`, default `main-menu`). */
+    menuHandle: string;
   };
   localization: CommerceLocale & {
     locale: string;

@@ -61,9 +61,11 @@ export const shopConfig = {
   },
   footer: {
     colorScheme: "scheme-4",
+    menuHandle: process.env.SHOPIFY_FOOTER_MENU_HANDLE || "footer",
   },
   header: {
     colorScheme: "scheme-1",
+    menuHandle: process.env.SHOPIFY_MAIN_MENU_HANDLE || "main-menu",
   },
   localization: {
     country: "US",
