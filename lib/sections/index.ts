@@ -1,3 +1,4 @@
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import { shopConfig } from "@/lib/config";
 import type { SectionPage } from "@/lib/sections/types";
 
@@ -9,10 +10,12 @@ export function getSectionCommerceTags(page: SectionPage): string[] {
   const tags = new Set<string>();
   for (const section of page.sections) {
     if (section.type === "hotspot") {
-      for (const hotspot of section.hotspots) tags.add(`product-${hotspot.product.handle}`);
+      for (const hotspot of section.hotspots)
+        tags.add(CACHE_TAGS.productHandle(hotspot.product.handle));
     }
     if (section.type === "collection-grid") {
-      for (const collection of section.collections) tags.add(`collection-${collection.handle}`);
+      for (const collection of section.collections)
+        tags.add(CACHE_TAGS.collectionHandle(collection.handle));
     }
   }
   return [...tags].sort();

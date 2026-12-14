@@ -1,11 +1,11 @@
-import type { ConsentConfig, I18nConfig } from "@shopify/hydrogen";
+import type { ConsentConfig, ShopifyLocale } from "@shopify/hydrogen";
 import type { initBotId } from "botid/client/core";
 import type { NextConfig } from "next";
 
 import type { SortValue } from "@/lib/collections/types";
 import type { ColorScheme } from "@/lib/sections/types";
 
-export type CommerceLocale = Pick<I18nConfig, "country" | "language">;
+export type CommerceLocale = ShopifyLocale;
 
 export type SocialPlatform =
   | "facebook"
@@ -159,6 +159,12 @@ export interface ShopConfig {
     popularTerms: ReadonlyArray<string>;
   };
   shopify: {
+    events: {
+      isEnabled: boolean;
+    };
+    webhooks: {
+      isEnabled: boolean;
+    };
     webmcp: {
       isEnabled: boolean;
     };

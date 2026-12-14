@@ -1,0 +1,27 @@
+// Cached reads build tags here, and server.ts maps Shopify changes to the same tags. Entity tags take numeric Shopify IDs; `*Handle` tags mark a by-handle lookup, which only a create or a handle change can redirect.
+export const CACHE_TAGS = {
+  article: (blogHandle: string, articleHandle: string) => `article-${blogHandle}-${articleHandle}`,
+  articles: "articles",
+  articlesIndex: "articles-index",
+  blog: (handle: string) => `blog-${handle}`,
+  blogs: "blogs",
+  blogsIndex: "blogs-index",
+  collection: (id: string) => `collection-${id}`,
+  collectionHandle: (handle: string) => `collection-handle-${handle}`,
+  collections: "collections",
+  collectionsIndex: "collections-index",
+  menus: "menus",
+  metaobject: (id: string) => `metaobject-${id}`,
+  // Metaobject handles are unique only within their type.
+  metaobjectHandle: (type: string, handle: string) => `metaobject-handle-${type}/${handle}`,
+  metaobjects: "metaobjects",
+  page: (handle: string) => `page-${handle}`,
+  pages: "pages",
+  policies: "policies",
+  product: (id: string) => `product-${id}`,
+  productCard: (id: string) => `product-card-${id}`,
+  productHandle: (handle: string) => `product-handle-${handle}`,
+  products: "products",
+  productsIndex: "products-index",
+  recommendations: (productId: string) => `recommendations-${productId}`,
+} as const;

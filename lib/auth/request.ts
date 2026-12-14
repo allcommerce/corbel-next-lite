@@ -9,6 +9,7 @@ import {
 
 import { shopConfig } from "@/lib/config";
 import type { CommerceLocale } from "@/lib/config/types";
+import { getShopifyI18n } from "@/lib/shopify/i18n";
 
 import type { SessionData } from "./types";
 
@@ -230,14 +231,14 @@ export function createCustomerRequestContext(
   locale: CommerceLocale,
 ): ShopifyRequestContext {
   const context = createShopifyRequestContext({
-    i18n: { country: locale.country, language: locale.language },
+    i18n: getShopifyI18n(locale),
     request,
   });
   return {
     ...context,
     // Hydrogen always sets `powered-by: Shopify, Hydrogen`; replace it after Hydrogen's headers apply.
-    applyResponseHeaders(headers) {
-      context.applyResponseHeaders(headers);
+    applyResponseHeaders(headers, status) {
+      context.applyResponseHeaders(headers, status);
       headers.set("powered-by", POWERED_BY);
     },
   };

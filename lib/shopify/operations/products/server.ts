@@ -492,6 +492,7 @@ const COLLECTION_PRODUCTS_QUERY = gql(
           hasNextPage
         }
       }
+      id
       products(first: $first, after: $after, sortKey: $sortKey, reverse: $reverse, filters: $filters) {
         filters {
           ...FilterFields
@@ -536,6 +537,7 @@ export async function fetchCollectionProducts(
   const { data } = response;
   if (!data.collection) {
     return {
+      collectionId: null,
       facets: { filters: [] },
       pageInfo: { hasNextPage: false, hasPreviousPage: false, startCursor: null, endCursor: null },
       products: [],
@@ -547,6 +549,7 @@ export async function fetchCollectionProducts(
     transformFilteredShopifyProductCard(product, selectedColor),
   );
   return {
+    collectionId: data.collection.id,
     facets: transformShopifyFilters(data.collection.products.filters, {
       activeFilters: filters,
       currencyCode: products[0]?.price.currencyCode,

@@ -78,6 +78,7 @@ const predictiveSearch = createPredictiveSearchServerHandlers({
     query: PREDICTIVE_SEARCH_QUERY_FRAGMENT,
   },
   limit: PREDICTIVE_SEARCH_LIMIT,
+  rateLimitHandling: "response",
   types: [...PREDICTIVE_SEARCH_TYPES],
   unavailableProducts: "LAST",
 });

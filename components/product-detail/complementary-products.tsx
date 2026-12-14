@@ -16,11 +16,13 @@ export async function ComplementaryProducts({
   excludeHandles = [],
   handle,
   limit,
+  productId,
   title,
 }: {
   excludeHandles?: string[];
   handle: string;
   limit: number;
+  productId: string;
   title: string;
 }) {
   const complementary = (
@@ -28,6 +30,7 @@ export async function ComplementaryProducts({
       handle,
       intent: "COMPLEMENTARY",
       locale: await getRouteCommerceLocale(),
+      productId,
     })
   ).filter((product) => !excludeHandles.includes(product.handle));
   if (complementary.length === 0) return null;

@@ -151,7 +151,7 @@ export function ProductDetailSection({
           {/* One boundary, so complementary picks never land above an already shown FBT and push it down. */}
           <Suspense fallback={null}>
             {shopConfig.pdp.complementaryProducts.isEnabled ? (
-              <PairsWellWith handle={product.handle} />
+              <PairsWellWith handle={product.handle} productId={product.id} />
             ) : null}
             {shopConfig.pdp.fbt.isEnabled ? (
               <FrequentlyBoughtTogether product={product} variantPromise={variantPromise} />
@@ -256,7 +256,7 @@ function ProductInfoArea({
 }
 
 // Complementary products already shown as "Frequently bought together" are not repeated here.
-async function PairsWellWith({ handle }: { handle: string }) {
+async function PairsWellWith({ handle, productId }: { handle: string; productId: string }) {
   const fbt = shopConfig.pdp.fbt.isEnabled
     ? await getFbtCompanions({ handle, locale: await getRouteCommerceLocale() })
     : undefined;
@@ -266,6 +266,7 @@ async function PairsWellWith({ handle }: { handle: string }) {
       excludeHandles={fbt?.products.map((product) => product.handle) ?? []}
       handle={handle}
       limit={4}
+      productId={productId}
       title="Complete the room"
     />
   );

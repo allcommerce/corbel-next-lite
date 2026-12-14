@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { NotFoundContent } from "@/components/not-found/not-found-content";
 import { shopConfig } from "@/lib/config";
 import { getCommerceLocale } from "@/lib/i18n";
+import { getShopifyI18n } from "@/lib/shopify/i18n";
 import { SHOPIFY_ROUTE_TEMPLATES } from "@/lib/shopify/routing";
 import { createRequestStorefrontClient } from "@/lib/shopify/storefront/server";
 
@@ -29,7 +30,7 @@ async function ShopifyNotFoundRedirect() {
 
   const request = new Request(url, { headers: requestHeaders });
   const requestContext = createShopifyRequestContext({
-    i18n: getCommerceLocale(),
+    i18n: getShopifyI18n(getCommerceLocale()),
     request,
   });
   const response = await handleShopifyRedirects({

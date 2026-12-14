@@ -30,6 +30,7 @@ export type CollectionProductsParams = {
 };
 
 export interface CollectionProductsResult extends ProductPage {
+  collectionId: string | null;
   facets: Facets;
   /** Liquid's products_count for these filters: first pages of up to 250 matches only. */
   total?: number;

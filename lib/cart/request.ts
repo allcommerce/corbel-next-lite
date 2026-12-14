@@ -11,7 +11,10 @@ import type { getHydrogenCustomerSession } from "@/lib/auth/request";
 import { BUY_NOW_API_PATH } from "@/lib/cart";
 import { CART_FRAGMENT } from "@/lib/shopify/fragments/cart";
 
-export const cartHandlers = createCartServerHandlers({ fragment: CART_FRAGMENT });
+export const cartHandlers = createCartServerHandlers({
+  fragment: CART_FRAGMENT,
+  rateLimitHandling: "response",
+});
 
 export function createCustomerCartHandlers(
   customerSession: Awaited<ReturnType<typeof getHydrogenCustomerSession>>,
@@ -19,6 +22,7 @@ export function createCustomerCartHandlers(
   return createCartServerHandlers({
     customerSession,
     fragment: CART_FRAGMENT,
+    rateLimitHandling: "response",
   });
 }
 

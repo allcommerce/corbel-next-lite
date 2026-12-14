@@ -1,6 +1,7 @@
 import type { ProductRecommendationIntent } from "@shopify/hydrogen/storefront-api-types";
 import { cacheLife, cacheTag } from "next/cache";
 
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import { shopConfig } from "@/lib/config";
 import type { CommerceLocale } from "@/lib/config/types";
 import { pickFbtCompanions } from "@/lib/product";
@@ -25,11 +26,16 @@ import type { SearchIndexProductsParams } from "@/lib/shopify/operations/product
 import { fetchProductStory } from "@/lib/shopify/operations/sections/server";
 
 // Only valid inside a cache directive scope.
-export function tagProducts(products: Array<{ id: string }>): void {
+function tagProductIds(products: Array<{ id: string }>, tag: (id: string) => string): void {
   for (const product of products) {
     const numericId = getNumericShopifyId(product.id);
-    if (numericId) cacheTag(`product-${numericId}`);
+    if (numericId) cacheTag(tag(numericId));
   }
+}
+
+// Corbel's cards render more than PRODUCT_CARD_FIELDS covers, so listings tag the full product.
+export function tagProducts(products: Array<{ id: string }>): void {
+  tagProductIds(products, CACHE_TAGS.product);
 }
 
 export async function getProduct(params: {
@@ -38,10 +44,15 @@ export async function getProduct(params: {
 }): Promise<ProductDetails | undefined> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("products", `product-${params.handle}`);
+  cacheTag(CACHE_TAGS.products, CACHE_TAGS.productHandle(params.handle));
 
   const product = await fetchProduct(params);
-  if (product) tagProducts([product]);
+  // A missing handle has no ID to tag, so the creates and handle changes that can fill it refresh the index.
+  if (!product) {
+    cacheTag(CACHE_TAGS.productsIndex);
+    return product;
+  }
+  tagProducts([product]);
   return product;
 }
 
@@ -52,7 +63,7 @@ export async function getVariantStock(params: {
 }): Promise<Record<string, number>> {
   "use cache: remote";
   cacheLife("minutes");
-  cacheTag("products", `product-${params.handle}`);
+  cacheTag(CACHE_TAGS.products, CACHE_TAGS.productHandle(params.handle));
   return fetchVariantStock(params);
 }
 
@@ -62,21 +73,26 @@ export async function getSearchIndexProducts(
 ): Promise<ProductPage> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("products", "products-index");
+  cacheTag(CACHE_TAGS.products, CACHE_TAGS.productsIndex);
 
   const result = await fetchSearchIndexProducts(params);
   tagProducts(result.products);
   return result;
 }
 
-export async function getProductRecommendations(params: {
+export async function getProductRecommendations({
+  productId,
+  ...params
+}: {
   handle: string;
   intent: ProductRecommendationIntent;
   locale: CommerceLocale;
+  productId: string;
 }): Promise<ProductCard[]> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("products", `recommendations-${params.handle}`);
+  cacheTag(CACHE_TAGS.products);
+  tagProductIds([{ id: productId }], CACHE_TAGS.recommendations);
 
   const products = await fetchProductRecommendations(params);
   tagProducts(products);
@@ -89,7 +105,7 @@ export async function getFbtProducts(params: {
 }): Promise<FbtProduct[]> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("products", `product-${params.handle}`);
+  cacheTag(CACHE_TAGS.products, CACHE_TAGS.productHandle(params.handle));
 
   const products = await fetchFbtProducts(params);
   tagProducts(products);
@@ -103,7 +119,7 @@ export async function getFbtRecommendations(params: {
 }): Promise<FbtProduct[]> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("products", `recommendations-${params.handle}`);
+  cacheTag(CACHE_TAGS.products, CACHE_TAGS.productHandle(params.handle));
 
   const products = await fetchFbtRecommendations(params);
   tagProducts(products);
@@ -134,6 +150,6 @@ export async function getProductStory(params: {
 }): Promise<ProductStory | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
   return fetchProductStory(params).catch(() => null);
 }

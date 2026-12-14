@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import type { CommerceLocale } from "@/lib/config/types";
 import { getSectionCommerceTags } from "@/lib/sections";
 import { DEFAULT_SECTION_PAGES } from "@/lib/sections/defaults";
@@ -23,7 +24,7 @@ export async function getSectionPage(params: {
 }): Promise<SectionPage | undefined> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
 
   const page = await fetchSectionPage(params);
   if (page) {
@@ -40,7 +41,7 @@ export async function getAnnouncementBar(params: {
 }): Promise<AnnouncementBar | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
   return fetchAnnouncementBar(params).catch(() => null);
 }
 
@@ -51,7 +52,7 @@ export async function getNewsletterPopup(params: {
 }): Promise<NewsletterPopup | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
   return fetchNewsletterPopup(params).catch(() => null);
 }
 
@@ -62,6 +63,6 @@ export async function getAgeVerifier(params: {
 }): Promise<AgeVerifier | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
   return fetchAgeVerifier(params).catch(() => null);
 }

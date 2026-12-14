@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import type { CommerceLocale } from "@/lib/config/types";
 import type { FooterSettings } from "@/lib/footer/types";
 import { fetchFooterSettings } from "@/lib/shopify/operations/sections/server";
@@ -11,7 +12,7 @@ export async function getFooterSettings(params: {
 }): Promise<FooterSettings | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("metaobjects", `metaobject-${params.handle}`);
+  cacheTag(CACHE_TAGS.metaobjects);
   return fetchFooterSettings(params).catch(() => null);
 }
 

@@ -25,6 +25,22 @@ describe("Shopify webhook tags", () => {
   it("refreshes the menu when a collection changes, since the menu shows collection images", async () => {
     const response = await POST(signed("collections/update", { handle: "seating", id: 42 }));
     const { tagsInvalidated } = await response.json();
-    expect(tagsInvalidated).toEqual(["menus", "collection-seating", "collection-42"]);
+    expect(tagsInvalidated).toEqual(["menus", "collection-handle-seating", "collection-42"]);
+  });
+
+  it("refreshes a product's by-handle reads, which section pages embed, on an update", async () => {
+    const response = await POST(
+      signed("products/update", {
+        admin_graphql_api_id: "gid://shopify/Product/7",
+        handle: "velvet-curve-sofa",
+      }),
+    );
+    const { tagsInvalidated } = await response.json();
+    expect(tagsInvalidated).toEqual([
+      "product-handle-velvet-curve-sofa",
+      "product-7",
+      "product-card-7",
+      "recommendations-7",
+    ]);
   });
 });

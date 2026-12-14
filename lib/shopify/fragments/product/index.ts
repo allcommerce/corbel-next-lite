@@ -232,6 +232,7 @@ export const PRODUCT_WITH_VARIANTS_FRAGMENT = gql(
   [PRODUCT_FRAGMENT],
 );
 
+// Card fields refresh listings only when their Shopify Events paths are in PRODUCT_CARD_FIELDS in lib/cache-tags/server.ts.
 export const PRODUCT_CARD_FRAGMENT = gql(
   `#graphql
   fragment ProductCardFields on Product {

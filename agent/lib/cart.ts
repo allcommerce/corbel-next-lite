@@ -9,6 +9,7 @@ import { z } from "zod";
 import { shopConfig } from "../../lib/config";
 import type { CommerceLocale } from "../../lib/config/types";
 import { CART_FRAGMENT } from "../../lib/shopify/fragments/cart";
+import { getShopifyI18n } from "../../lib/shopify/i18n";
 import { createRequestStorefrontClient } from "../../lib/shopify/storefront/server";
 
 const cartHandlers = createCartServerHandlers({ fragment: CART_FRAGMENT });
@@ -23,7 +24,7 @@ export async function getCart(cartId: string | undefined, locale: CommerceLocale
   const request = new Request(new URL("/api/cart", shopConfig.site.url), {
     headers: { cookie: createCartCookie(cartId).split(";")[0] },
   });
-  const requestContext = createShopifyRequestContext({ i18n: locale, request });
+  const requestContext = createShopifyRequestContext({ i18n: getShopifyI18n(locale), request });
   const storefrontClient = createRequestStorefrontClient(requestContext);
   const { data } = await cartHandlers.get({ request, storefrontClient });
   if (data.errors?.length) throw new Error(data.errors[0].message);
@@ -44,7 +45,7 @@ export async function mutateCart(
     },
     method: "POST",
   });
-  const requestContext = createShopifyRequestContext({ i18n: locale, request });
+  const requestContext = createShopifyRequestContext({ i18n: getShopifyI18n(locale), request });
   const storefrontClient = createRequestStorefrontClient(requestContext);
   try {
     const result = await cartHandlers.post({ request, storefrontClient });

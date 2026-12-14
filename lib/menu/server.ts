@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import { getCollection } from "@/lib/collections/server";
 import type { CommerceLocale } from "@/lib/config/types";
 import type { Image } from "@/lib/media/types";
@@ -14,7 +15,7 @@ export async function getMenu(params: {
 }): Promise<MenuItem[] | null> {
   "use cache: remote";
   cacheLife("max");
-  cacheTag("menus");
+  cacheTag(CACHE_TAGS.menus);
 
   const items = await fetchMenu(params);
   if (!items) return null;

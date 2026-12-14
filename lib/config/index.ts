@@ -114,6 +114,13 @@ export const shopConfig = {
     popularTerms: ["Sofas", "Lighting", "Ceramics", "Linens", "New arrivals", "Sale"],
   },
   shopify: {
+    events: {
+      isEnabled: false,
+    },
+    // Needs SHOPIFY_WEBHOOK_SECRET and product, collection and metaobject webhook subscriptions.
+    webhooks: {
+      isEnabled: true,
+    },
     webmcp: {
       isEnabled: false,
     },

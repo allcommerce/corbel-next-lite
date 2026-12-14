@@ -20,9 +20,9 @@ describe("getSectionCommerceTags", () => {
       ],
     } as unknown as SectionPage;
     expect(getSectionCommerceTags(page)).toEqual([
-      "collection-seating",
-      "collection-tables",
-      "product-paper-pendant",
+      "collection-handle-seating",
+      "collection-handle-tables",
+      "product-handle-paper-pendant",
     ]);
   });
 });

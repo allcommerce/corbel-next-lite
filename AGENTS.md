@@ -50,7 +50,9 @@ Every feature belongs to exactly one owner. If a change cannot name its owner, o
 
 ## This is NOT the Next.js you know
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
 
@@ -58,6 +60,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 Read the installed Hydrogen README and bundled skills before changing an SDK integration. Do not apply React Router loaders, actions, or Oxygen setup.
 
+- Build Hydrogen request contexts with `getShopifyI18n(locale)` from `lib/shopify/i18n/index.ts`, keeping one single-locale definition per commerce context.
 - Presentation uses domain models, never raw Shopify responses.
 - Render Shopify HTML (`body`, `contentHtml`, `descriptionHtml`) only after its `fetch*` operation passes it through `sanitizeShopifyHtml` from `lib/shopify/html/server.ts`, under an `oxlint-disable-next-line react/no-danger -- … pass through sanitizeShopifyHtml when fetched.` directive.
 - `storefront.request` injects `$country: CountryCode`/`$language: LanguageCode` from its optional `locale: { country, language }` commerce context, defaulting to `shopConfig.localization`; this is not the formatting locale string. Same-named variables of other types are the caller's to pass.
@@ -163,3 +166,11 @@ This project replaces the upstream "no new tests" policy; keep this section when
 Default to none. A comment is one line stating a hidden constraint, an upstream workaround, a non-obvious invariant, or a cross-system quirk, and survives only if an agent would otherwise break behavior. Never restate names, narrate code, reference current work or PRs, add banners, leave a `TODO` without `TODO(handle): reason`, or write multi-line prose. Keep tooling directives and generated or license headers.
 
 <!-- END:vercel-shop-style -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

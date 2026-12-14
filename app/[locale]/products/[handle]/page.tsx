@@ -215,7 +215,7 @@ async function ProductPageContent({
         variantPromise={variantPromise}
       />
       {shopConfig.pdp.relatedProducts.isEnabled && !product.isGiftCard ? (
-        <RelatedProductsSection handle={handle} limit={4} />
+        <RelatedProductsSection handle={handle} limit={4} productId={product.id} />
       ) : null}
     </>
   );

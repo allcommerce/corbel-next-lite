@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 
+import { CACHE_TAGS } from "@/lib/cache-tags";
 import {
   fetchArticleSitemapPage,
   fetchSitemapPage,
@@ -28,9 +29,15 @@ function tagSitemapResources(type: ShopifySitemapType, resources: SitemapResourc
     return;
   }
 
-  const prefix = type === "BLOG" ? "blog" : type === "COLLECTION" ? "collection" : "product";
+  // Sitemap resources carry no ID, and each entry is a by-handle URL.
+  const tag =
+    type === "BLOG"
+      ? CACHE_TAGS.blog
+      : type === "COLLECTION"
+        ? CACHE_TAGS.collectionHandle
+        : CACHE_TAGS.productHandle;
   for (const resource of resources) {
-    cacheTag(`${prefix}-${resource.handle}`);
+    cacheTag(tag(resource.handle));
   }
 }
 
