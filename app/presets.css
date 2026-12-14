@@ -1,0 +1,1238 @@
+/* Colour presets from the Corbel Liquid theme. */
+
+:root[data-preset="bisque"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2c2824;
+  --background: #f0edea;
+  --body-line-height: 1.7;
+  --border: #ddd9d3;
+  --brand: #6b6b5e;
+  --brand-foreground: #ffffff;
+  --brand-hover: #5a5a4e;
+  --button-case: uppercase;
+  --button-tracking: 0.12em;
+  --card: #f7f5f2;
+  --card-foreground: #2c2824;
+  --foreground: #2c2824;
+  --input: #88847f;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #6a655e;
+  --popover: #f7f5f2;
+  --popover-foreground: #2c2824;
+  --primary: #6b6b5e;
+  --primary-foreground: #ffffff;
+  --radius: 0rem;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2c2824;
+  --stone: #e8e5e1;
+  --surface: #f7f5f2;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2c2824;
+  --background: #f0edea;
+  --border: #ddd9d3;
+  --brand: #6b6b5e;
+  --brand-foreground: #ffffff;
+  --brand-hover: #5a5a4e;
+  --card: #f7f5f2;
+  --card-foreground: #2c2824;
+  --foreground: #2c2824;
+  --input: #88847f;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #6a655e;
+  --popover: #f7f5f2;
+  --popover-foreground: #2c2824;
+  --primary: #6b6b5e;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2c2824;
+  --stone: #e8e5e1;
+  --surface: #f7f5f2;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #33302c;
+  --background: #e8e4de;
+  --border: #ccc7c0;
+  --brand: #61584b;
+  --brand-foreground: #ffffff;
+  --brand-hover: #564d40;
+  --card: #f0edea;
+  --card-foreground: #33302c;
+  --foreground: #33302c;
+  --input: #807c76;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #5b564f;
+  --popover: #f0edea;
+  --popover-foreground: #33302c;
+  --primary: #61584b;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #33302c;
+  --stone: #d7d3cc;
+  --surface: #f0edea;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #f5f0e8;
+  --border: #e2d9ce;
+  --brand: #705d47;
+  --brand-foreground: #ffffff;
+  --brand-hover: #64533d;
+  --card: #faf7f2;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #8b837a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #73675c;
+  --popover: #faf7f2;
+  --popover-foreground: #2d2520;
+  --primary: #705d47;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #efe9e0;
+  --surface: #faf7f2;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1c1c1c;
+  --background: #f4f4f2;
+  --border: #e2e2df;
+  --brand: #8a6a42;
+  --brand-foreground: #f4f4f2;
+  --brand-hover: #785a36;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --foreground: #1c1c1c;
+  --input: #878785;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #5e5e5e;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1c;
+  --primary: #1c1c1c;
+  --primary-foreground: #f4f4f2;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1c1c1c;
+  --stone: #e9e9e7;
+  --surface: #ffffff;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1a1a1a;
+  --background: #fafaf8;
+  --border: #e8e6e1;
+  --brand: #7a6548;
+  --brand-foreground: #ffffff;
+  --brand-hover: #6a5840;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --foreground: #1a1a1a;
+  --input: #8d8c89;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #595959;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #7a6548;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1a1a1a;
+  --stone: #efeeea;
+  --surface: #ffffff;
+}
+
+[data-preset="bisque"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1e2a1e;
+  --background: #eef2ec;
+  --border: #d6dfd4;
+  --brand: #4f7340;
+  --brand-foreground: #eef2ec;
+  --brand-hover: #456634;
+  --card: #f7faf6;
+  --card-foreground: #1e2a1e;
+  --foreground: #1e2a1e;
+  --input: #7e887d;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #566552;
+  --popover: #f7faf6;
+  --popover-foreground: #1e2a1e;
+  --primary: #1e2a1e;
+  --primary-foreground: #eef2ec;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1e2a1e;
+  --stone: #e0e7de;
+  --surface: #f7faf6;
+}
+
+:root[data-preset="neroli"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #fbf5f3;
+  --body-line-height: 1.7;
+  --border: #ede6e2;
+  --brand: #9d5560;
+  --brand-foreground: #ffffff;
+  --brand-hover: #985058;
+  --button-case: none;
+  --button-tracking: 0.04em;
+  --card: #ffffff;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #918985;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #736760;
+  --popover: #ffffff;
+  --popover-foreground: #2d2520;
+  --primary: #9d5560;
+  --primary-foreground: #ffffff;
+  --radius: 2.5rem;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #f3ece9;
+  --surface: #ffffff;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #fbf5f3;
+  --border: #ede6e2;
+  --brand: #9d5560;
+  --brand-foreground: #ffffff;
+  --brand-hover: #985058;
+  --card: #ffffff;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #918985;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #736760;
+  --popover: #ffffff;
+  --popover-foreground: #2d2520;
+  --primary: #9d5560;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #f3ece9;
+  --surface: #ffffff;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #3a2e28;
+  --background: #f8f0ed;
+  --border: #e8ddd8;
+  --brand: #a1424b;
+  --brand-foreground: #ffffff;
+  --brand-hover: #864148;
+  --card: #fdf9f7;
+  --card-foreground: #3a2e28;
+  --foreground: #3a2e28;
+  --input: #918680;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #736862;
+  --popover: #fdf9f7;
+  --popover-foreground: #3a2e28;
+  --primary: #a1424b;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #3a2e28;
+  --stone: #f3eae7;
+  --surface: #fdf9f7;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #fff8f6;
+  --border: #f0e4de;
+  --brand: #975158;
+  --brand-foreground: #ffffff;
+  --brand-hover: #814c4f;
+  --card: #ffffff;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #928883;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #776d67;
+  --popover: #ffffff;
+  --popover-foreground: #2d2520;
+  --primary: #975158;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #fbf2ef;
+  --surface: #ffffff;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1c1c1c;
+  --background: #f4f4f2;
+  --border: #e2e2df;
+  --brand: #8a6a42;
+  --brand-foreground: #f4f4f2;
+  --brand-hover: #785a36;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --foreground: #1c1c1c;
+  --input: #878785;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #5e5e5e;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1c;
+  --primary: #1c1c1c;
+  --primary-foreground: #f4f4f2;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1c1c1c;
+  --stone: #e9e9e7;
+  --surface: #ffffff;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #f5f0e8;
+  --border: #e2d9ce;
+  --brand: #835733;
+  --brand-foreground: #ffffff;
+  --brand-hover: #6f4f33;
+  --card: #faf7f2;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #8b837a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #73675c;
+  --popover: #faf7f2;
+  --popover-foreground: #2d2520;
+  --primary: #835733;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #efe9e0;
+  --surface: #faf7f2;
+}
+
+[data-preset="neroli"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1e2a1e;
+  --background: #eef2ec;
+  --border: #d6dfd4;
+  --brand: #4f7340;
+  --brand-foreground: #eef2ec;
+  --brand-hover: #456634;
+  --card: #f7faf6;
+  --card-foreground: #1e2a1e;
+  --foreground: #1e2a1e;
+  --input: #7e887d;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #566552;
+  --popover: #f7faf6;
+  --popover-foreground: #1e2a1e;
+  --primary: #1e2a1e;
+  --primary-foreground: #eef2ec;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1e2a1e;
+  --stone: #e0e7de;
+  --surface: #f7faf6;
+}
+
+:root[data-preset="savile"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f5f3f0;
+  --background: #1a1a1a;
+  --body-line-height: 1.6;
+  --border: #3a3430;
+  --brand: #d4a574;
+  --brand-foreground: #1a1a1a;
+  --brand-hover: #c49564;
+  --button-case: uppercase;
+  --button-tracking: 0.15em;
+  --card: #242424;
+  --card-foreground: #f5f3f0;
+  --foreground: #f5f3f0;
+  --input: #76716d;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #a09890;
+  --popover: #242424;
+  --popover-foreground: #f5f3f0;
+  --primary: #d4a574;
+  --primary-foreground: #1a1a1a;
+  --radius: 0rem;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f5f3f0;
+  --stone: #272423;
+  --surface: #242424;
+}
+
+[data-preset="savile"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f5f3f0;
+  --background: #1a1a1a;
+  --border: #3a3430;
+  --brand: #d4a574;
+  --brand-foreground: #1a1a1a;
+  --brand-hover: #c49564;
+  --card: #242424;
+  --card-foreground: #f5f3f0;
+  --foreground: #f5f3f0;
+  --input: #76716d;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #a09890;
+  --popover: #242424;
+  --popover-foreground: #f5f3f0;
+  --primary: #d4a574;
+  --primary-foreground: #1a1a1a;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f5f3f0;
+  --stone: #272423;
+  --surface: #242424;
+}
+
+[data-preset="savile"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f0ede8;
+  --background: #222222;
+  --border: #3e3a36;
+  --brand: #c8a882;
+  --brand-foreground: #222222;
+  --brand-hover: #b89872;
+  --card: #2e2e2e;
+  --card-foreground: #f0ede8;
+  --foreground: #f0ede8;
+  --input: #7e7a76;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #9a948e;
+  --popover: #2e2e2e;
+  --popover-foreground: #f0ede8;
+  --primary: #c8a882;
+  --primary-foreground: #222222;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f0ede8;
+  --stone: #2d2c2a;
+  --surface: #2e2e2e;
+}
+
+[data-preset="savile"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1a1a1a;
+  --background: #fafaf8;
+  --border: #e8e6e1;
+  --brand: #7a6548;
+  --brand-foreground: #ffffff;
+  --brand-hover: #6a5840;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --foreground: #1a1a1a;
+  --input: #8d8c89;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #595959;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #7a6548;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1a1a1a;
+  --stone: #efeeea;
+  --surface: #ffffff;
+}
+
+[data-preset="savile"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1c1c1c;
+  --background: #f4f4f2;
+  --border: #e2e2df;
+  --brand: #8a6a42;
+  --brand-foreground: #f4f4f2;
+  --brand-hover: #785a36;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --foreground: #1c1c1c;
+  --input: #878785;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #5e5e5e;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1c;
+  --primary: #1c1c1c;
+  --primary-foreground: #f4f4f2;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1c1c1c;
+  --stone: #e9e9e7;
+  --surface: #ffffff;
+}
+
+[data-preset="savile"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #2d2520;
+  --background: #f5f0e8;
+  --border: #e2d9ce;
+  --brand: #8c613d;
+  --brand-foreground: #ffffff;
+  --brand-hover: #8b5f3a;
+  --card: #faf7f2;
+  --card-foreground: #2d2520;
+  --foreground: #2d2520;
+  --input: #8b837a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #73675b;
+  --popover: #faf7f2;
+  --popover-foreground: #2d2520;
+  --primary: #8c613d;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #2d2520;
+  --stone: #efe9e0;
+  --surface: #faf7f2;
+}
+
+[data-preset="savile"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #1e2a1e;
+  --background: #eef2ec;
+  --border: #d6dfd4;
+  --brand: #4f7340;
+  --brand-foreground: #eef2ec;
+  --brand-hover: #456634;
+  --card: #f7faf6;
+  --card-foreground: #1e2a1e;
+  --foreground: #1e2a1e;
+  --input: #7e887d;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #566552;
+  --popover: #f7faf6;
+  --popover-foreground: #1e2a1e;
+  --primary: #1e2a1e;
+  --primary-foreground: #eef2ec;
+  --ring: #2563eb;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #1e2a1e;
+  --stone: #e0e7de;
+  --surface: #f7faf6;
+}
+
+:root[data-preset="corbel"][data-theme="dark"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e9e4dd;
+  --background: #26231f;
+  --border: #423d37;
+  --brand: #9d9c8c;
+  --brand-foreground: #26231f;
+  --brand-hover: #acab9a;
+  --card: #302c28;
+  --card-foreground: #e9e4dd;
+  --foreground: #e9e4dd;
+  --input: #7e7973;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #afa99f;
+  --popover: #302c28;
+  --popover-foreground: #e9e4dd;
+  --primary: #9d9c8c;
+  --primary-foreground: #26231f;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e9e4dd;
+  --stone: #312d29;
+  --surface: #302c28;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede6db;
+  --background: #231e18;
+  --border: #403930;
+  --brand: #d2a074;
+  --brand-foreground: #231e18;
+  --brand-hover: #e0ae82;
+  --card: #2d2720;
+  --card-foreground: #ede6db;
+  --foreground: #ede6db;
+  --input: #7b746a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a797;
+  --popover: #2d2720;
+  --popover-foreground: #ede6db;
+  --primary: #d2a074;
+  --primary-foreground: #231e18;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede6db;
+  --stone: #2f2922;
+  --surface: #2d2720;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e0e0e0;
+  --background: #121212;
+  --border: #333333;
+  --brand: #d4a574;
+  --brand-foreground: #121212;
+  --brand-hover: #c49564;
+  --card: #1e1e1e;
+  --card-foreground: #e0e0e0;
+  --foreground: #e0e0e0;
+  --input: #6e6e6e;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #a0a0a0;
+  --popover: #1e1e1e;
+  --popover-foreground: #e0e0e0;
+  --primary: #d4a574;
+  --primary-foreground: #121212;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e0e0e0;
+  --stone: #1f1f1f;
+  --surface: #1e1e1e;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede2df;
+  --background: #241d1c;
+  --border: #423734;
+  --brand: #c98b91;
+  --brand-foreground: #241d1c;
+  --brand-hover: #d7989e;
+  --card: #2e2625;
+  --card-foreground: #ede2df;
+  --foreground: #ede2df;
+  --input: #807572;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a39e;
+  --popover: #2e2625;
+  --popover-foreground: #ede2df;
+  --primary: #c98b91;
+  --primary-foreground: #241d1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede2df;
+  --stone: #302726;
+  --surface: #2e2625;
+}
+
+[data-preset="corbel"][data-theme="dark"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e8ede8;
+  --background: #1c2a1c;
+  --border: #344834;
+  --brand: #8baf6b;
+  --brand-foreground: #1c2a1c;
+  --brand-hover: #7a9e5a;
+  --card: #243024;
+  --card-foreground: #e8ede8;
+  --foreground: #e8ede8;
+  --input: #6e7d6e;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #9db69d;
+  --popover: #243024;
+  --popover-foreground: #e8ede8;
+  --primary: #8baf6b;
+  --primary-foreground: #1c2a1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e8ede8;
+  --stone: #263626;
+  --surface: #243024;
+}
+
+:root[data-preset="bisque"][data-theme="dark"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e9e4dd;
+  --background: #26231f;
+  --border: #423d37;
+  --brand: #9d9c8c;
+  --brand-foreground: #26231f;
+  --brand-hover: #acab9a;
+  --card: #302c28;
+  --card-foreground: #e9e4dd;
+  --foreground: #e9e4dd;
+  --input: #7e7973;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #afa99f;
+  --popover: #302c28;
+  --popover-foreground: #e9e4dd;
+  --primary: #9d9c8c;
+  --primary-foreground: #26231f;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e9e4dd;
+  --stone: #312d29;
+  --surface: #302c28;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede6db;
+  --background: #231e18;
+  --border: #403930;
+  --brand: #d2a074;
+  --brand-foreground: #231e18;
+  --brand-hover: #e0ae82;
+  --card: #2d2720;
+  --card-foreground: #ede6db;
+  --foreground: #ede6db;
+  --input: #7b746a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a797;
+  --popover: #2d2720;
+  --popover-foreground: #ede6db;
+  --primary: #d2a074;
+  --primary-foreground: #231e18;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede6db;
+  --stone: #2f2922;
+  --surface: #2d2720;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f0edea;
+  --background: #2c2824;
+  --border: #4a4640;
+  --brand: #c4a882;
+  --brand-foreground: #2c2824;
+  --brand-hover: #b49872;
+  --card: #3a3632;
+  --card-foreground: #f0edea;
+  --foreground: #f0edea;
+  --input: #898581;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aaa39c;
+  --popover: #3a3632;
+  --popover-foreground: #f0edea;
+  --primary: #c4a882;
+  --primary-foreground: #2c2824;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f0edea;
+  --stone: #38342f;
+  --surface: #3a3632;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede2df;
+  --background: #241d1c;
+  --border: #423734;
+  --brand: #c98b91;
+  --brand-foreground: #241d1c;
+  --brand-hover: #d7989e;
+  --card: #2e2625;
+  --card-foreground: #ede2df;
+  --foreground: #ede2df;
+  --input: #807572;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a39e;
+  --popover: #2e2625;
+  --popover-foreground: #ede2df;
+  --primary: #c98b91;
+  --primary-foreground: #241d1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede2df;
+  --stone: #302726;
+  --surface: #2e2625;
+}
+
+[data-preset="bisque"][data-theme="dark"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e8ede8;
+  --background: #1c2a1c;
+  --border: #344834;
+  --brand: #8baf6b;
+  --brand-foreground: #1c2a1c;
+  --brand-hover: #7a9e5a;
+  --card: #243024;
+  --card-foreground: #e8ede8;
+  --foreground: #e8ede8;
+  --input: #6e7d6e;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #9db69d;
+  --popover: #243024;
+  --popover-foreground: #e8ede8;
+  --primary: #8baf6b;
+  --primary-foreground: #1c2a1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e8ede8;
+  --stone: #263626;
+  --surface: #243024;
+}
+
+:root[data-preset="neroli"][data-theme="dark"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e9e4dd;
+  --background: #26231f;
+  --border: #423d37;
+  --brand: #9d9c8c;
+  --brand-foreground: #26231f;
+  --brand-hover: #acab9a;
+  --card: #302c28;
+  --card-foreground: #e9e4dd;
+  --foreground: #e9e4dd;
+  --input: #7e7973;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #afa99f;
+  --popover: #302c28;
+  --popover-foreground: #e9e4dd;
+  --primary: #9d9c8c;
+  --primary-foreground: #26231f;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e9e4dd;
+  --stone: #312d29;
+  --surface: #302c28;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede6db;
+  --background: #231e18;
+  --border: #403930;
+  --brand: #d2a074;
+  --brand-foreground: #231e18;
+  --brand-hover: #e0ae82;
+  --card: #2d2720;
+  --card-foreground: #ede6db;
+  --foreground: #ede6db;
+  --input: #7b746a;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a797;
+  --popover: #2d2720;
+  --popover-foreground: #ede6db;
+  --primary: #d2a074;
+  --primary-foreground: #231e18;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede6db;
+  --stone: #2f2922;
+  --surface: #2d2720;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f5f0ed;
+  --background: #2d2520;
+  --border: #4a3e38;
+  --brand: #d4969c;
+  --brand-foreground: #2d2520;
+  --brand-hover: #c4868c;
+  --card: #3a302a;
+  --card-foreground: #f5f0ed;
+  --foreground: #f5f0ed;
+  --input: #887e79;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b8a8a0;
+  --popover: #3a302a;
+  --popover-foreground: #f5f0ed;
+  --primary: #d4969c;
+  --primary-foreground: #2d2520;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f5f0ed;
+  --stone: #392f2a;
+  --surface: #3a302a;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede2df;
+  --background: #241d1c;
+  --border: #423734;
+  --brand: #c98b91;
+  --brand-foreground: #241d1c;
+  --brand-hover: #d7989e;
+  --card: #2e2625;
+  --card-foreground: #ede2df;
+  --foreground: #ede2df;
+  --input: #807572;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a39e;
+  --popover: #2e2625;
+  --popover-foreground: #ede2df;
+  --primary: #c98b91;
+  --primary-foreground: #241d1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede2df;
+  --stone: #302726;
+  --surface: #2e2625;
+}
+
+[data-preset="neroli"][data-theme="dark"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e8ede8;
+  --background: #1c2a1c;
+  --border: #344834;
+  --brand: #8baf6b;
+  --brand-foreground: #1c2a1c;
+  --brand-hover: #7a9e5a;
+  --card: #243024;
+  --card-foreground: #e8ede8;
+  --foreground: #e8ede8;
+  --input: #6e7d6e;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #9db69d;
+  --popover: #243024;
+  --popover-foreground: #e8ede8;
+  --primary: #8baf6b;
+  --primary-foreground: #1c2a1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e8ede8;
+  --stone: #263626;
+  --surface: #243024;
+}
+
+:root[data-preset="savile"][data-theme="dark"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-1"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-2"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e9e4dd;
+  --background: #26231f;
+  --border: #423d37;
+  --brand: #9d9c8c;
+  --brand-foreground: #26231f;
+  --brand-hover: #acab9a;
+  --card: #302c28;
+  --card-foreground: #e9e4dd;
+  --foreground: #e9e4dd;
+  --input: #7e7973;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #afa99f;
+  --popover: #302c28;
+  --popover-foreground: #e9e4dd;
+  --primary: #9d9c8c;
+  --primary-foreground: #26231f;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e9e4dd;
+  --stone: #312d29;
+  --surface: #302c28;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-3"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #eceae6;
+  --background: #141312;
+  --border: #3a3633;
+  --brand: #c2a079;
+  --brand-foreground: #141312;
+  --brand-hover: #d2b089;
+  --card: #1e1c1a;
+  --card-foreground: #eceae6;
+  --foreground: #eceae6;
+  --input: #6f6c69;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #aba59e;
+  --popover: #1e1c1a;
+  --popover-foreground: #eceae6;
+  --primary: #c2a079;
+  --primary-foreground: #141312;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #eceae6;
+  --stone: #23211f;
+  --surface: #1e1c1a;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-4"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #f5f3f0;
+  --background: #0f0f0f;
+  --border: #2a2620;
+  --brand: #e0b888;
+  --brand-foreground: #0f0f0f;
+  --brand-hover: #d0a878;
+  --card: #1a1a1a;
+  --card-foreground: #f5f3f0;
+  --foreground: #f5f3f0;
+  --input: #6f6c67;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #8a8480;
+  --popover: #1a1a1a;
+  --popover-foreground: #f5f3f0;
+  --primary: #e0b888;
+  --primary-foreground: #0f0f0f;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #f5f3f0;
+  --stone: #1a1816;
+  --surface: #1a1a1a;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-5"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #ede2df;
+  --background: #241d1c;
+  --border: #423734;
+  --brand: #c98b91;
+  --brand-foreground: #241d1c;
+  --brand-hover: #d7989e;
+  --card: #2e2625;
+  --card-foreground: #ede2df;
+  --foreground: #ede2df;
+  --input: #807572;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #b4a39e;
+  --popover: #2e2625;
+  --popover-foreground: #ede2df;
+  --primary: #c98b91;
+  --primary-foreground: #241d1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #ede2df;
+  --stone: #302726;
+  --surface: #2e2625;
+}
+
+[data-preset="savile"][data-theme="dark"] [data-scheme="scheme-6"] {
+  --accent: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --accent-foreground: #e8ede8;
+  --background: #1c2a1c;
+  --border: #344834;
+  --brand: #8baf6b;
+  --brand-foreground: #1c2a1c;
+  --brand-hover: #7a9e5a;
+  --card: #243024;
+  --card-foreground: #e8ede8;
+  --foreground: #e8ede8;
+  --input: #6e7d6e;
+  --muted: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --muted-foreground: #9db69d;
+  --popover: #243024;
+  --popover-foreground: #e8ede8;
+  --primary: #8baf6b;
+  --primary-foreground: #1c2a1c;
+  --ring: #22d3ee;
+  --secondary: color-mix(in oklab, var(--foreground) 7%, var(--background));
+  --secondary-foreground: #e8ede8;
+  --stone: #263626;
+  --surface: #243024;
+}

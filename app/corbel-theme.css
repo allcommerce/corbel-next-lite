@@ -1,0 +1,558 @@
+/* Corbel-only tokens; template tokens that Corbel retunes keep their names in globals.css. */
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-button: var(--button);
+  --color-button-foreground: var(--button-foreground);
+  --color-button-hover: var(--button-hover);
+  --color-muted-strong: var(--muted-strong);
+  --color-stone: var(--stone);
+  --color-surface: var(--surface);
+  --container-page: 90rem;
+  --font-heading: var(--font-corbel-heading);
+  --radius-media: 4px;
+  --spacing-gutter: var(--gutter);
+}
+
+:root {
+  --body-line-height: 1.6;
+  --brand: #7a6548;
+  --brand-foreground: #ffffff;
+  --brand-hover: #6a5840;
+  --muted-strong: #595959;
+  --button-case: uppercase;
+  --button-tracking: 0.06em;
+  /* Liquid's page margin: 24px, growing with wide windows to 48px at 1440px. */
+  --gutter: max(min(24px, 7vw), min(3.333vw, 3rem));
+  --surface: #ffffff;
+}
+
+@media (max-width: 749px) {
+  :root {
+    --gutter: min(16px, 5.4vw);
+  }
+}
+
+/* Liquid's .btn--primary: the scheme's text on its background; the accent under dark ink in dark mode. Every primary button's hover is its fill 12% toward its label. The cart count is the scheme accent. */
+:root,
+[data-scheme] {
+  --button: var(--foreground);
+  --button-foreground: var(--background);
+  --button-hover: color-mix(in oklab, var(--button) 88%, var(--button-foreground));
+  --count-badge: var(--brand);
+  --count-badge-foreground: var(--brand-foreground);
+  /* Liquid's --stone-bg: the border 60% (40% in dark mode) of the way from the background. Each scheme block carries its own, backed off for its secondary text. */
+  --stone: color-mix(in srgb, var(--border) 60%, var(--background));
+}
+:root[data-theme="dark"],
+[data-theme="dark"] [data-scheme] {
+  --button: var(--brand);
+  --button-foreground: #1a1a1a;
+  --stone: color-mix(in srgb, var(--border) 40%, var(--background));
+}
+
+/* Dark mode (lib/color-mode): scheme colours are generated into app/presets.css; these have no Liquid dark setting. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --muted-strong: #b3ada6;
+  --destructive: #ff6b6b;
+  --destructive-foreground: #141312;
+  --positive: #6fbf8a;
+  --positive-foreground: #141312;
+}
+
+/* Liquid's dark-mode overrides key off the colour-mode toggle (<html data-theme>), not the system preference. */
+@custom-variant theme-dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Button lettering follows the active preset (app/presets.css). */
+@utility button-type {
+  letter-spacing: var(--button-tracking);
+  text-transform: var(--button-case);
+}
+
+/* A section's padding setting is its desktop value; like the Liquid theme, tablets get 75% and phones 50%. */
+@utility section-padding {
+  padding-block: calc(var(--section-pt) * 0.5) calc(var(--section-pb) * 0.5);
+  @media (min-width: 750px) {
+    padding-block: calc(var(--section-pt) * 0.75) calc(var(--section-pb) * 0.75);
+  }
+  @media (min-width: 990px) {
+    padding-block: var(--section-pt) var(--section-pb);
+  }
+}
+
+/* Liquid's .text-scrim--corner: a white or black wash (the scheme background's tone) at --scrim-opacity behind text in a
+   banner's bottom start corner, fading out above and after the text; the text takes the opposite ink. The wash reaches
+   100vmax past the text so its own edges fall outside the clipped photo. */
+.text-scrim-corner {
+  --scrim: var(--background);
+  --scrim-ink: var(--foreground);
+  --scrim-edge: 100vmax;
+  --scrim-f: clamp(4rem, 10vw, 8rem);
+  isolation: isolate;
+  position: relative;
+  color: var(--scrim-ink);
+}
+@supports (color: oklch(from red l c h)) {
+  .text-scrim-corner {
+    --scrim: oklch(from var(--background) round(l) 0 0);
+    --scrim-ink: oklch(from var(--scrim) calc(1 - round(l)) 0 0);
+  }
+}
+.text-scrim-corner::before {
+  --scrim-mask:
+    linear-gradient(
+      to right,
+      #000 calc(100% - var(--scrim-edge)),
+      transparent calc(100% - var(--scrim-edge) + var(--scrim-f))
+    ),
+    linear-gradient(
+      to bottom,
+      transparent calc(var(--scrim-edge) - var(--scrim-f)),
+      #000 var(--scrim-edge)
+    );
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--scrim-edge));
+  background: color-mix(in srgb, var(--scrim) var(--scrim-opacity, 55%), transparent);
+  mask-image: var(--scrim-mask);
+  mask-composite: intersect;
+  pointer-events: none;
+}
+[dir="rtl"] .text-scrim-corner::before {
+  --scrim-mask:
+    linear-gradient(
+      to left,
+      #000 calc(100% - var(--scrim-edge)),
+      transparent calc(100% - var(--scrim-edge) + var(--scrim-f))
+    ),
+    linear-gradient(
+      to bottom,
+      transparent calc(var(--scrim-edge) - var(--scrim-f)),
+      #000 var(--scrim-edge)
+    );
+}
+
+/* Liquid's RTE quote: a rule and regular-weight italics, no generated quote marks on top of the ones the text already has. */
+.prose blockquote {
+  border-inline-start-color: var(--border);
+  border-inline-start-width: 3px;
+  font-weight: 400;
+  margin-block: 1.5rem;
+  padding: 1rem 1.5rem;
+}
+.prose blockquote > :first-child {
+  margin-block-start: 0;
+}
+.prose blockquote > :last-child {
+  margin-block-end: 0;
+}
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
+}
+
+/* Over a top hero the header is Liquid's flat 55% black band with white ink until the page scrolls (4.8:1 for white even over a white photo); a hero in a hidden <Activity> (a route left by client navigation) does not count. */
+body:has([data-header-overlay]:not([style*="display: none"] *):not([style*="display:none"] *))
+  #nav-outer:not([data-scrolled]) {
+  --background: rgb(0 0 0 / 0.55);
+  --border: transparent;
+  --count-badge: #ffffff;
+  --count-badge-foreground: #1a1a1a;
+  --foreground: #ffffff;
+  --muted-foreground: rgb(255 255 255 / 0.8);
+  --ring: #ffffff;
+  color: var(--foreground);
+}
+
+/* Section colour schemes from the Corbel preset; a section sets data-scheme and its subtree inherits. */
+[data-scheme="scheme-1"] {
+  --background: #fafaf8;
+  --foreground: #1a1a1a;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --muted: #f0edea;
+  --muted-foreground: #6b6b6b;
+  --muted-strong: #595959;
+  --accent: #f0edea;
+  --accent-foreground: #1a1a1a;
+  --border: #e8e6e1;
+  --input: #8d8c89;
+  --brand: #7a6548;
+  --brand-hover: #6a5840;
+  --primary: #7a6548;
+  --primary-foreground: #ffffff;
+  --stone: #efeeea;
+}
+[data-scheme="scheme-2"] {
+  --background: #f0edea;
+  --foreground: #2c2824;
+  --surface: #f7f5f2;
+  --card: #f7f5f2;
+  --card-foreground: #2c2824;
+  --muted: #e6e2dd;
+  --muted-foreground: #6c6761;
+  --muted-strong: #5f5a54;
+  --accent: #e6e2dd;
+  --accent-foreground: #2c2824;
+  --border: #ddd9d3;
+  --input: #88847f;
+  --brand: #6b6b5e;
+  --brand-hover: #5a5a4e;
+  --primary: #6b6b5e;
+  --primary-foreground: #ffffff;
+  --stone: #ece9e5;
+}
+[data-scheme="scheme-3"] {
+  --background: #f5f0e8;
+  --foreground: #2d2520;
+  --surface: #faf7f2;
+  --card: #faf7f2;
+  --card-foreground: #2d2520;
+  --muted: #ece5da;
+  --muted-foreground: #73675c;
+  --muted-strong: #62584c;
+  --accent: #ece5da;
+  --accent-foreground: #2d2520;
+  --border: #e2d9ce;
+  --input: #8b837a;
+  --brand: #835733;
+  --brand-hover: #6f4f33;
+  --primary: #835733;
+  --primary-foreground: #ffffff;
+  --stone: #efe9e0;
+}
+[data-scheme="scheme-4"] {
+  --background: #f4f4f2;
+  --foreground: #1c1c1c;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --muted: #eaeae7;
+  --muted-foreground: #5e5e5e;
+  --muted-strong: #5c5c5c;
+  --accent: #eaeae7;
+  --accent-foreground: #1c1c1c;
+  --border: #e2e2df;
+  --input: #878785;
+  --brand: #8a6a42;
+  --brand-hover: #785a36;
+  --primary: #1c1c1c;
+  --primary-foreground: #f4f4f2;
+  --stone: #e9e9e7;
+}
+[data-scheme="scheme-5"] {
+  --background: #fbf5f3;
+  --foreground: #2d2520;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #2d2520;
+  --muted: #f3eae6;
+  --muted-foreground: #756b66;
+  --muted-strong: #6b635e;
+  --accent: #f3eae6;
+  --accent-foreground: #2d2520;
+  --border: #ede6e2;
+  --input: #918985;
+  --brand: #9c4b53;
+  --brand-hover: #81494e;
+  --primary: #9c4b53;
+  --primary-foreground: #ffffff;
+  --stone: #f5efec;
+}
+[data-scheme="scheme-6"] {
+  --background: #eef2ec;
+  --foreground: #1e2a1e;
+  --surface: #f7faf6;
+  --card: #f7faf6;
+  --card-foreground: #1e2a1e;
+  --muted: #e2e9df;
+  --muted-foreground: #566552;
+  --muted-strong: #566553;
+  --accent: #e2e9df;
+  --accent-foreground: #1e2a1e;
+  --border: #d6dfd4;
+  --input: #7e887d;
+  --brand: #4f7340;
+  --brand-hover: #456634;
+  --primary: #1e2a1e;
+  --primary-foreground: #eef2ec;
+  --stone: #e0e7de;
+}
+/* Liquid's --scheme-text-muted in dark mode; it is the same in every preset, so it is not generated into presets.css. */
+[data-theme="dark"] [data-scheme="scheme-1"] {
+  --muted-strong: #b3ada6;
+}
+[data-theme="dark"] [data-scheme="scheme-2"] {
+  --muted-strong: #b7b1a7;
+}
+[data-theme="dark"] [data-scheme="scheme-3"] {
+  --muted-strong: #bbae9e;
+}
+[data-theme="dark"] [data-scheme="scheme-4"] {
+  --muted-strong: #ababab;
+}
+[data-theme="dark"] [data-scheme="scheme-5"] {
+  --muted-strong: #bcaba6;
+}
+[data-theme="dark"] [data-scheme="scheme-6"] {
+  --muted-strong: #b4c6b4;
+}
+
+/* Section content rises in as it enters the viewport; motion only, so text keeps full contrast throughout.
+   Browsers without scroll timelines show it in place. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-reveal] {
+      animation: corbel-reveal linear both;
+      animation-range: entry 0% entry 40%;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes corbel-reveal {
+  from {
+    transform: translateY(2rem);
+  }
+}
+
+/* Age gate: shown only after its boot script ran, never for a verified visitor or once it failed open. */
+:root.age-gate-js:not(.age-verified, .age-gate-failed) [data-slot="age-gate"] {
+  display: flex;
+}
+
+/* The typography plugin sets fixed greys; follow the scheme so rich text reads in dark mode too (beats .prose-neutral). */
+html .prose {
+  --tw-prose-body: var(--foreground);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-lead: var(--muted-foreground);
+  --tw-prose-links: var(--brand-hover, var(--brand));
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--muted-foreground);
+  --tw-prose-bullets: var(--tw-prose-body);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--foreground);
+  --tw-prose-quote-borders: var(--border);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+}
+
+/* Liquid's RTE rhythm (component-snippets.css): 16px under paragraphs and lists, 8px under items, lists inset 24px
+   (ordered 32px), headings at 1.3 with 32px above and 12px below, 24px around media, tables, code and rules. */
+.prose :where(p, ul, ol):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  margin-block: 0 1rem;
+}
+.prose :where(ul, ol):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  padding-inline-start: 1.5rem;
+}
+.prose :where(ol):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  padding-inline-start: 2rem;
+}
+.prose :where(li):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  margin-block: 0 0.5rem;
+  padding-inline-start: 0;
+}
+.prose
+  :where(img, video, iframe, figure, table, pre, hr):not(
+    :where([class~="not-prose"], [class~="not-prose"] *)
+  ) {
+  margin-block: 1.5rem;
+}
+.prose
+  :where(figure)
+  > :where(img, video, iframe):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  margin-block: 0;
+}
+.prose :where(h1, h2, h3, h4, h5, h6):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  line-height: 1.3;
+  margin-block: 2rem 0.75rem;
+}
+.prose
+  :where(div, article)
+  > :first-child:not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  margin-block-start: 0;
+}
+.prose > :last-child,
+.prose > div:last-child > :last-child {
+  margin-block-end: 0;
+}
+
+/* Liquid's article caption: small, muted, centred under its image. */
+.prose figcaption:not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  text-align: center;
+}
+
+/* Liquid's RTE link: the scheme's accent at regular weight on a 1px underline, the text colour on hover. */
+.prose a:not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  font-weight: 400;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 150ms ease-out;
+}
+.prose a:not(:where([class~="not-prose"], [class~="not-prose"] *)):hover {
+  color: var(--foreground);
+}
+
+/* Liquid sets headings in the heading face at regular weight; unlayered so it outranks the weight and text-size utilities, while a leading utility still sets the line height through --tw-leading. */
+:is(h1, h2, h3, h4, h5, h6).font-heading,
+.prose :is(h1, h2, h3, h4) {
+  font-family: var(--font-corbel-heading);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: var(--tw-leading, 1.2);
+}
+/* The rule above would set prose headings at 1.2; Liquid's RTE keeps them at 1.3. */
+.prose :is(h1, h2, h3, h4):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  line-height: var(--tw-leading, 1.3);
+}
+
+/* Liquid base.css: kerning and ligatures on every heading (Chromium on Windows leaves kerning off without
+   it, so headings ran ~1.5% wider and wrapped earlier), old-style figures in h1 and h2. */
+@layer base {
+  :where(h1, h2, h3, h4, h5, h6) {
+    font-feature-settings:
+      "liga" 1,
+      "kern" 1;
+    text-rendering: optimizeLegibility;
+  }
+  :where(h1, h2) {
+    font-variant-numeric: oldstyle-nums;
+  }
+}
+
+/* Liquid's 2px ring in the scheme focus colour, 3px out; in the base layer so a component can still draw its own. */
+@layer base {
+  *:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+
+/* Liquid's default collection template (data-cols="4") is 4 columns from 750px; search stays at 3 until 990px. */
+@media (min-width: 750px) {
+  [data-wide-grid="collection"] [data-browse-grid] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* The shopper's grid density (components/collections/grid-density-toggle.tsx), wide screens only as in the Liquid theme; until one is picked, 3 then 4 from 1280px (3 beside the filter column) as defaultGridDensity says, so the grid always matches the pressed button. Unlayered, so it overrides the grids' column utilities from 990px. */
+@media (min-width: 990px) {
+  [data-browse-grid] {
+    grid-template-columns: repeat(var(--browse-grid-cols, 3), minmax(0, 1fr));
+  }
+  /* Liquid's default collection template: no rails, 4 columns from here. */
+  [data-wide-grid] [data-browse-grid] {
+    grid-template-columns: repeat(var(--browse-grid-cols, 4), minmax(0, 1fr));
+  }
+  html[data-grid-cols="2"] {
+    --browse-grid-cols: 2;
+  }
+  html[data-grid-cols="3"] {
+    --browse-grid-cols: 3;
+  }
+  html[data-grid-cols="4"] {
+    --browse-grid-cols: 4;
+  }
+
+  /* List view, the Liquid theme's "ledger row": image, then title and details, price at the end. */
+  html[data-grid-cols="list"] {
+    --browse-grid-cols: 1;
+  }
+  html[data-grid-cols="list"] [data-browse-grid] {
+    row-gap: 0;
+  }
+  html[data-grid-cols="list"]
+    [data-browse-grid]
+    > :is([data-slot="product-card"], [data-slot="product-card-skeleton"]) {
+    border-bottom: 1px solid var(--border);
+    padding-block: 1.5rem;
+  }
+  html[data-grid-cols="list"] [data-browse-grid] > :first-child {
+    border-top: 1px solid var(--border);
+  }
+  html[data-grid-cols="list"]
+    [data-browse-grid]
+    :is([data-slot="product-card-image-container"], [data-slot="product-card-skeleton"]) {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+    column-gap: 1.5rem;
+  }
+  html[data-grid-cols="list"] [data-browse-grid] [data-slot="product-card-content"] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    column-gap: 1.5rem;
+  }
+  html[data-grid-cols="list"] [data-browse-grid] [data-slot="product-card-content"] > * {
+    grid-column: 1;
+  }
+  /* Span the rows rather than 1 / -1, which with implicit rows pins the price to the first row only. */
+  html[data-grid-cols="list"]
+    [data-browse-grid]
+    [data-slot="product-card-content"]
+    > [data-slot="product-card-price"] {
+    grid-column: 2;
+    grid-row: 1 / span 6;
+  }
+  html[data-grid-cols="list"] [data-browse-grid] [data-slot="product-card-title"] {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  [data-browse-grid] {
+    grid-template-columns: repeat(var(--browse-grid-cols, 4), minmax(0, 1fr));
+  }
+  [data-filter-column] [data-browse-grid] {
+    grid-template-columns: repeat(var(--browse-grid-cols, 3), minmax(0, 1fr));
+  }
+}
+
+/* Liquid's card rows (component-snippets.css): in a product grid each card spans six of the grid's rows (image, vendor, title, price, rating, swatches), so each kind of row lines up across a row of cards and a card without one leaves it empty. The grid's row gap moves under each card, or it would also open between a card's own rows. */
+@supports (grid-template-rows: subgrid) {
+  :root:not([data-grid-cols="list"]) [data-card-rows] {
+    margin-block-end: calc(var(--card-row-gap) * -1);
+    row-gap: 0;
+    & > * {
+      margin-block-end: var(--card-row-gap);
+    }
+    & > :is([data-slot="product-card"], [data-slot="product-card-skeleton"]) {
+      display: grid;
+      grid-row: span 6;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+    & [data-slot="product-card-image-container"] {
+      display: contents;
+    }
+    & [data-slot="product-card-content"] {
+      display: grid;
+      grid-row: span 5;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+    & [data-card-row="1"] {
+      grid-row: 1;
+      padding-block-end: 1rem;
+    }
+    & [data-card-row="2"] {
+      grid-row: 2;
+    }
+    & [data-card-row="3"] {
+      grid-row: 3;
+      padding-block-start: 1rem;
+    }
+    & [data-card-row="5"] {
+      align-content: start;
+      grid-row: 5;
+      padding-block-start: 1rem;
+    }
+  }
+}

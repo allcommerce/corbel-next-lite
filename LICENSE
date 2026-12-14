@@ -1,0 +1,36 @@
+Corbel Lite License
+
+Copyright (c) 2026 PapaThemes. All rights reserved.
+
+Corbel Lite ("the Software") is free of charge. This license covers the Software
+except for the parts that come from Vercel Shop, which remain under the MIT
+license in LICENSE-VERCEL-SHOP.
+
+You may:
+
+1. Use the Software to build and run your own online store.
+2. Use the Software to build and run one online store for one client, per copy
+   of the Software you set up for that client.
+3. Modify the Software for either of those uses.
+
+You may not:
+
+1. Sell, resell, sublicense, or rent the Software or a derivative of it.
+2. Redistribute or republish the Software or a derivative of it as a theme,
+   template, starter kit, or any similar product, whether free or paid,
+   including on a marketplace or a template gallery.
+3. Remove or change this license or the copyright notices in the Software.
+
+A "derivative" is any work based on the Software, in whole or in part,
+including a modified copy.
+
+Keeping your store's code in a private repository, or handing it to the one
+client the store was built for, is not redistribution.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
