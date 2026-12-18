@@ -2,7 +2,7 @@
 
 **A calm, editorial Shopify storefront for furniture, home and lifestyle brands.** Built with Next.js 16, React 19 and Tailwind CSS 4 on [Vercel Shop](https://github.com/vercel/shop). Connect your own Shopify store and deploy it to Vercel with three environment variables.
 
-[**Lite demo**](https://corbel-next-lite-omega.vercel.app) · [**Pro demo**](https://corbel-next-chi.vercel.app) · [**Corbel Lite page**](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) · [**Get Corbel Pro**](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
+[**Lite demo**](https://corbel-next-lite-omega.vercel.app) · [**Pro demo**](https://corbel-next-chi.vercel.app) · [**Documentation**](https://corbel-next.papathemes.com) · [**Corbel Lite page**](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) · [**Get Corbel Pro**](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/allcommerce/corbel-next-lite&env=NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN,NEXT_PUBLIC_SHOPIFY_STOREFRONT_ACCESS_TOKEN,NEXT_PUBLIC_SHOPIFY_SHOP_ID)
 
@@ -116,7 +116,7 @@ pnpm dev                     # http://localhost:3000
 
 Other scripts: `pnpm build`, `pnpm start`, `pnpm test`, `pnpm lint`, `pnpm typecheck`.
 
-Store settings such as the store name, colour schemes, the product page options and the cart extras live in [`lib/config/index.ts`](lib/config/index.ts). The guides in [`docs/`](docs/README.md) cover setup, configuration, customization and troubleshooting.
+Store settings such as the store name, colour schemes, the product page options and the cart extras live in [`lib/config/index.ts`](lib/config/index.ts). The guides in [`docs/`](docs/README.md), also online at [corbel-next.papathemes.com](https://corbel-next.papathemes.com), cover setup, configuration, customization and troubleshooting.
 
 ## More from PapaThemes
 
