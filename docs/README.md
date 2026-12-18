@@ -14,7 +14,8 @@ default in these guides comes from the code in this repository.
 | [Troubleshooting](troubleshooting.md)         | Fix a failed build, a page that does not update or a missing feature               |
 
 Need more collection templates, other product page layouts, subscriptions, a contact form or markets and language
-switching? [Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/) adds them.
+switching? [Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) adds them. The free edition also has
+[its own page](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) on papathemes.com.
 
 ## Where settings live
 

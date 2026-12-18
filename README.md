@@ -1,8 +1,44 @@
-# Corbel Lite
+# Corbel Lite: free headless Shopify theme for Next.js
 
-Corbel Lite is a free headless Shopify storefront for Next.js, built on [Vercel Shop](https://github.com/vercel/shop). It is the free edition of Corbel for Next.js by PapaThemes: a calm, editorial store design for furniture, home and lifestyle brands, ready to deploy to Vercel with your own Shopify store.
+**A calm, editorial Shopify storefront for furniture, home and lifestyle brands.** Built with Next.js 16, React 19 and Tailwind CSS 4 on [Vercel Shop](https://github.com/vercel/shop). Connect your own Shopify store and deploy it to Vercel with three environment variables.
 
-It includes:
+[**Lite demo**](https://corbel-next-lite-omega.vercel.app) · [**Pro demo**](https://corbel-next-chi.vercel.app) · [**Corbel Lite page**](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) · [**Get Corbel Pro ($349)**](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/allcommerce/corbel-next-lite&env=NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN,NEXT_PUBLIC_SHOPIFY_STOREFRONT_ACCESS_TOKEN,NEXT_PUBLIC_SHOPIFY_SHOP_ID)
+
+[![Corbel Lite home page with a full-width hero slideshow of a cream sofa and an oak coffee table](docs/images/lite-home.jpg)](https://corbel-next-lite-omega.vercel.app)
+
+Shopify keeps your catalog, cart, checkout and customer accounts. This app renders the storefront, on your own host, with your own code.
+
+## Lite or Pro?
+
+Corbel Lite is a working store you can launch for free. [Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) is the complete storefront: every layout, the selling features and the content pages, with support.
+
+|                                                         |                          Lite                          |                                                                                       Pro                                                                                        |
+| ------------------------------------------------------- | :----------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| **Price**                                               |                        **Free**                        |                                                                                     **$349**                                                                                     |
+| **Design and layouts**                                  |                                                        |                                                                                                                                                                                  |
+| Home page sections                                      |                        9 types                         |                                                                                   **27 types**                                                                                   |
+| Collection templates                                    |                           1                            |                                                                                      **9**                                                                                       |
+| Product page layouts                                    |                     1 (media left)                     |                                                                              **5**, set per product                                                                              |
+| Gallery modes                                           |                 Stacked, with lightbox                 |                                                      Stacked, grid, mosaic, carousel, spotlight, thumbnail rail, hover zoom                                                      |
+| Lookbook, contact form, about, FAQ, stores, trade pages |                           –                            |                                                                                        ✅                                                                                        |
+| **Selling features**                                    |                                                        |                                                                                                                                                                                  |
+| Cart drawer, predictive search, journal                 |                           ✅                           |                                                                                        ✅                                                                                        |
+| Cart upsell                                             |                           –                            |                                                                                        ✅                                                                                        |
+| Subscriptions, pre-orders, Shopify Bundles              |                           –                            |                                                                                        ✅                                                                                        |
+| Sticky add-to-cart, quick view, size guide, pickup      |                           –                            |                                                                                        ✅                                                                                        |
+| Gift card page                                          |                           –                            |                                                                                        ✅                                                                                        |
+| Shopify Markets (country and language)                  |                       One locale                       |                                                                                        ✅                                                                                        |
+| Customer accounts (Customer Account API)                |                Included, off by default                |                                                                                        ✅                                                                                        |
+| Sitemap, `llms.txt`, Schema.org, light/dark mode        |                           ✅                           |                                                                                        ✅                                                                                        |
+| **Setup, support and licence**                          |                                                        |                                                                                                                                                                                  |
+| Demo content setup scripts                              |                           –                            |                                                                                        ✅                                                                                        |
+| Email support and 1 year of updates                     |                           –                            |                                                                                        ✅                                                                                        |
+| Licence                                                 |           Your own store or one client store           |                                                                           Regular License, one website                                                                           |
+|                                                         | [Lite demo](https://corbel-next-lite-omega.vercel.app) | [Pro demo](https://corbel-next-chi.vercel.app) · **[Get Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)** |
+
+## What you get in Lite
 
 - **Home page** built from sections: hero slideshow, collection grid, editorial collage, featured collection, image with text, shoppable hotspot image, trust strip, journal posts and rich text. It works out of the box with built-in defaults and reads a `corbel_page` metaobject when your store has one.
 - **Collection pages** with filters, sorting, paging and a grid density toggle.
@@ -12,6 +48,32 @@ It includes:
 - **Journal**: blog list and article pages.
 - Basic Shopify pages, policies, sitemap, `/llms.txt`, Markdown views and Schema.org data.
 - Light and dark mode, Shopify analytics and cookie consent.
+
+|                                                        Collection page                                                         |                                                         Product page                                                          |
+| :----------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------: |
+| ![Corbel Lite collection page with a banner, filters, sorting and a four-column product grid](docs/images/lite-collection.jpg) |    ![Corbel Lite product page for a dining chair with wood and seat options and add to cart](docs/images/lite-product.jpg)    |
+|                                                          **Journal**                                                           |                                                        **On a phone**                                                         |
+|                       ![Corbel Lite journal page with a featured article](docs/images/lite-journal.jpg)                        | <img src="docs/images/lite-product-phone.jpg" alt="Corbel Lite product page on a phone with a swipeable gallery" width="240"> |
+
+## Corbel Pro
+
+[![Corbel Pro home page with hero slideshow, mega menu, currency and language pickers](docs/images/pro-home-hero.jpg)](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
+
+Same design, finished store. [Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) adds what a growing shop needs next:
+
+- **More layouts**: 9 collection templates with promo tiles in the grid, 5 product page layouts and more gallery modes, set per product.
+- **More ways to sell**: subscriptions and selling plans, pre-orders, Shopify Bundles, a gift card page, quick view, a sticky add-to-cart bar, size guides, store pickup and cart upsell.
+- **International**: Shopify Markets with country and language switching.
+- **Ready-made pages**: lookbook, about, FAQ, contact form, stores, events, press and trade, plus home sections such as testimonials, countdown, video, before and after, and comparison tables.
+- **A faster start**: scripts that set up the metaobjects, content and demo catalog in your store, email support and 1 year of updates.
+
+|                                                    Shop the room                                                     |                                                      Wide gallery product page                                                       |
+| :------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: |
+| ![Corbel Pro shop the room section with product hotspots on a bedroom photo](docs/images/pro-home-shop-the-room.jpg) | ![Corbel Pro wide gallery product page with upholstery options and subscription plans](docs/images/pro-pdp-velvet-curve-sofa.jpg) |
+|                                                 **Sidebar filters**                                                  |                                                     **Cart drawer with upsell**                                                      |
+|  ![Corbel Pro collection page with sidebar filters and a three-column grid](docs/images/pro-collection-filters.jpg)  |               ![Corbel Pro cart drawer with product upsell, gift wrap and order note](docs/images/pro-cart-drawer.jpg)               |
+
+**[See the Pro demo](https://corbel-next-chi.vercel.app)** · **[Get Corbel Pro for $349](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)** · [Ask a question before you buy](https://papathemes.com/contact-us/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
 
 ## Deploy to Vercel
 
@@ -56,16 +118,13 @@ Other scripts: `pnpm build`, `pnpm start`, `pnpm test`, `pnpm lint`, `pnpm typec
 
 Store settings such as the store name, colour schemes, the product page options and the cart extras live in [`lib/config/index.ts`](lib/config/index.ts). The guides in [`docs/`](docs/README.md) cover setup, configuration, customization and troubleshooting.
 
-## Corbel Pro
+## More from PapaThemes
 
-[Corbel for Next.js](https://papathemes.com/corbel-nextjs-shopify-theme/) adds:
+- [Corbel Lite](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite): this free edition, on our site
+- [Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite): the complete Next.js storefront
+- [Headless Shopify themes](https://papathemes.com/headless-shopify-themes/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) and [all our Shopify products](https://papathemes.com/shopify/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
 
-- More collection templates and promo tiles inside the product grid.
-- More product page layouts and gallery modes, set per product, with hover zoom.
-- Subscriptions and selling plans, pre-orders, bundles, a gift card page, a sticky add-to-cart bar, quick view and quick add, size guides, store pickup and cart upsell.
-- Shopify Markets: country and language switching.
-- Ready-made pages: lookbook, about, FAQ, contact form, stores, events, press and trade, with more home sections such as testimonials, countdown, video, before and after, and comparison tables.
-- Scripts that set up the metaobjects, content and demo catalog in your store.
+Found a bug in Lite? [Open an issue](https://github.com/allcommerce/corbel-next-lite/issues).
 
 ## License
 
