@@ -69,7 +69,7 @@ Same design, finished store. [Corbel Pro](https://papathemes.com/corbel-nextjs-s
 
 |                                                    Shop the room                                                     |                                                      Wide gallery product page                                                       |
 | :------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: |
-| ![Corbel Pro shop the room section with product hotspots on a bedroom photo](docs/images/pro-home-shop-the-room.jpg) | ![Corbel Pro wide gallery product page with upholstery swatches and subscription options](docs/images/pro-pdp-velvet-curve-sofa.jpg) |
+| ![Corbel Pro shop the room section with product hotspots on a bedroom photo](docs/images/pro-home-shop-the-room.jpg) | ![Corbel Pro wide gallery product page with upholstery options and subscription plans](docs/images/pro-pdp-velvet-curve-sofa.jpg) |
 |                                                 **Sidebar filters**                                                  |                                                     **Cart drawer with upsell**                                                      |
 |  ![Corbel Pro collection page with sidebar filters and a three-column grid](docs/images/pro-collection-filters.jpg)  |               ![Corbel Pro cart drawer with product upsell, gift wrap and order note](docs/images/pro-cart-drawer.jpg)               |
 
