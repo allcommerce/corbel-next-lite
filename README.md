@@ -2,7 +2,7 @@
 
 **A calm, editorial Shopify storefront for furniture, home and lifestyle brands.** Built with Next.js 16, React 19 and Tailwind CSS 4 on [Vercel Shop](https://github.com/vercel/shop). Connect your own Shopify store and deploy it to Vercel with three environment variables.
 
-[**Lite demo**](https://corbel-next-lite-omega.vercel.app) · [**Pro demo**](https://corbel-next-chi.vercel.app) · [**Corbel Lite page**](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) · [**Get Corbel Pro ($349)**](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
+[**Lite demo**](https://corbel-next-lite-omega.vercel.app) · [**Pro demo**](https://corbel-next-chi.vercel.app) · [**Corbel Lite page**](https://papathemes.com/corbel-lite-free-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite) · [**Get Corbel Pro**](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/allcommerce/corbel-next-lite&env=NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN,NEXT_PUBLIC_SHOPIFY_STOREFRONT_ACCESS_TOKEN,NEXT_PUBLIC_SHOPIFY_SHOP_ID)
 
@@ -16,7 +16,7 @@ Corbel Lite is a working store you can launch for free. [Corbel Pro](https://pap
 
 |                                                         |                          Lite                          |                                                                                       Pro                                                                                        |
 | ------------------------------------------------------- | :----------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| **Price**                                               |                        **Free**                        |                                                                                     **$349**                                                                                     |
+| **Price**                                               |                        **Free**                        |                         [See pricing](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)                          |
 | **Design and layouts**                                  |                                                        |                                                                                                                                                                                  |
 | Home page sections                                      |                        9 types                         |                                                                                   **27 types**                                                                                   |
 | Collection templates                                    |                           1                            |                                                                                      **9**                                                                                       |
@@ -67,13 +67,13 @@ Same design, finished store. [Corbel Pro](https://papathemes.com/corbel-nextjs-s
 - **Ready-made pages**: lookbook, about, FAQ, contact form, stores, events, press and trade, plus home sections such as testimonials, countdown, video, before and after, and comparison tables.
 - **A faster start**: scripts that set up the metaobjects, content and demo catalog in your store, email support and 1 year of updates.
 
-|                                                    Shop the room                                                     |                                                      Wide gallery product page                                                       |
-| :------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: |
+|                                                    Shop the room                                                     |                                                     Wide gallery product page                                                     |
+| :------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------: |
 | ![Corbel Pro shop the room section with product hotspots on a bedroom photo](docs/images/pro-home-shop-the-room.jpg) | ![Corbel Pro wide gallery product page with upholstery options and subscription plans](docs/images/pro-pdp-velvet-curve-sofa.jpg) |
-|                                                 **Sidebar filters**                                                  |                                                     **Cart drawer with upsell**                                                      |
-|  ![Corbel Pro collection page with sidebar filters and a three-column grid](docs/images/pro-collection-filters.jpg)  |               ![Corbel Pro cart drawer with product upsell, gift wrap and order note](docs/images/pro-cart-drawer.jpg)               |
+|                                                 **Sidebar filters**                                                  |                                                    **Cart drawer with upsell**                                                    |
+|  ![Corbel Pro collection page with sidebar filters and a three-column grid](docs/images/pro-collection-filters.jpg)  |             ![Corbel Pro cart drawer with product upsell, gift wrap and order note](docs/images/pro-cart-drawer.jpg)              |
 
-**[See the Pro demo](https://corbel-next-chi.vercel.app)** · **[Get Corbel Pro for $349](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)** · [Ask a question before you buy](https://papathemes.com/contact-us/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
+**[See the Pro demo](https://corbel-next-chi.vercel.app)** · **[Get Corbel Pro](https://papathemes.com/corbel-nextjs-shopify-theme/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)** · [Ask a question before you buy](https://papathemes.com/contact-us/?utm_source=github&utm_medium=readme&utm_campaign=corbel-lite)
 
 ## Deploy to Vercel
 
